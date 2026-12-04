@@ -2,15 +2,16 @@
 
 **Management & digital leadership researcher · Organizational behavior · Responsible AI in HRM**
 
-<p>
-  <a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/official/scopus.png" height="26" alt="Scopus"></a>
-  &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=hfNSEOEAAAAJ&amp;hl=en"><img src="assets/official/scholar.png" width="22" height="22" alt=""> Google Scholar</a>
-  &nbsp;·&nbsp;
-  <a href="https://orcid.org/0009-0007-4544-6769"><img src="assets/official/orcid.svg" width="22" height="22" alt=""> ORCID</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/official/linkedin.png" width="22" height="22" alt=""> LinkedIn</a>
-</p>
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle" width="108"><a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/official/scopus.png" width="63" height="24" alt=""><br>Scopus</a></td>
+      <td align="center" valign="middle" width="108"><a href="https://scholar.google.com/citations?user=hfNSEOEAAAAJ&amp;hl=en"><img src="assets/official/scholar.png" width="24" height="24" alt=""><br>Google Scholar</a></td>
+      <td align="center" valign="middle" width="108"><a href="https://orcid.org/0009-0007-4544-6769"><img src="assets/official/orcid.svg" width="24" height="24" alt=""><br>ORCID</a></td>
+      <td align="center" valign="middle" width="108"><a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/official/linkedin.png" width="24" height="24" alt=""><br>LinkedIn</a></td>
+    </tr>
+  </tbody>
+</table>
 
 [Israfil Munna on Instagram (@israfil_munna2026)](https://www.instagram.com/israfil_munna2026/)
 
