@@ -2,11 +2,14 @@
 
 **Management & digital leadership researcher · Organizational behavior · Responsible AI in HRM**
 
-<p align="left">
-  <a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/link-scopus.svg" alt="Scopus" width="94" height="33"></a>
-  <a href="https://scholar.google.com/citations?user=hfNSEOEAAAAJ&amp;hl=en"><img src="assets/link-scholar.svg" alt="Google Scholar" width="144" height="33"></a>
-  <a href="https://orcid.org/0009-0007-4544-6769"><img src="assets/link-orcid.svg" alt="ORCID" width="94" height="33"></a>
-  <a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="100" height="33"></a>
+<p>
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/official/scopus.png" height="26" alt="Scopus"></a>
+  &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=hfNSEOEAAAAJ&amp;hl=en"><img src="assets/official/scholar.png" width="22" height="22" alt=""> Google Scholar</a>
+  &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0007-4544-6769"><img src="assets/official/orcid.svg" width="22" height="22" alt=""> ORCID</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/official/linkedin.png" width="22" height="22" alt=""> LinkedIn</a>
 </p>
 
 [Israfil Munna on Instagram (@israfil_munna2026)](https://www.instagram.com/israfil_munna2026/)
