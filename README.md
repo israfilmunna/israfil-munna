@@ -5,7 +5,7 @@
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="middle" width="124"><a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/official/scopus.png" width="63" height="24" alt=""><br>Scopus</a></td>
+      <td align="center" valign="middle" width="124"><a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/official/scopus-wordmark.png" width="68" height="24" alt=""><br>Scopus</a></td>
       <td align="center" valign="middle" width="124"><a href="https://scholar.google.com/citations?user=hfNSEOEAAAAJ&amp;hl=en"><img src="assets/official/scholar.png" width="24" height="24" alt=""><br>Google&nbsp;Scholar</a></td>
       <td align="center" valign="middle" width="124"><a href="https://orcid.org/0009-0007-4544-6769"><img src="assets/official/orcid.svg" width="24" height="24" alt=""><br>ORCID</a></td>
       <td align="center" valign="middle" width="124"><a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/official/linkedin.png" width="24" height="24" alt=""><br>LinkedIn</a></td>
