@@ -9,9 +9,9 @@
   <a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="100" height="33"></a>
 </p>
 
-I study how leadership and HR practices shape whether employees are ready to use AI, trust it, and retain their judgment when working with it. My research focuses on SMEs and higher education in South and Southeast Asia.
+I study how leadership and human resource practices shape employee readiness for AI, trust in AI-supported decisions, and engagement at work. My research focuses on SMEs and higher education in Bangladesh and Indonesia.
 
-[Featured work](#featured-work) · [Research agenda](#research-agenda) · [Methods](#methods) · [Publication list](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
+[Featured work](#featured-work) · [Research agenda](#research-agenda) · [Methods](#methods) · [Academic service](#academic-service--recognition) · [Publication list](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
 
 ## Featured work
 
@@ -30,7 +30,12 @@ My co-authors and I interviewed 48 employees about how they interpret supervisor
 My co-authors and I synthesized research on digital leadership, human–AI collaboration, and sustainable organizational performance. The review maps the evidence and identifies questions that cross-sectional research has left open.  
 [*International Journal of Organizational Leadership* · Read the review](https://ijol.cikd.ca/article_60904.html)
 
-[Browse selected publications and DOI links →](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
+### What connects electronic HRM with employee engagement?
+**Higher education · Bangladesh**  
+This study examines whether perceived organizational support helps explain the link between electronic HRM and employee engagement in private universities.  
+[*Human Resources Management and Services* · Read the paper](https://doi.org/10.18282/hrms5872)
+
+[Browse all eight journal articles from my CV and their DOI links →](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
 
 ## Research agenda
 
@@ -42,13 +47,21 @@ My co-authors and I synthesized research on digital leadership, human–AI colla
 
 ## Methods
 
-- **Quantitative:** Survey design, measurement validation, and PLS-SEM; SmartPLS, SPSS, and R.
-- **Qualitative:** Semi-structured interviews and thematic analysis.
-- **Evidence synthesis:** PRISMA-guided systematic reviews and bibliometric mapping with VOSviewer.
+| Approach | Methods & tools |
+| :--- | :--- |
+| Quantitative | Questionnaire design, measurement validation, mediation, and PLS-SEM · SmartPLS, SPSS, and R |
+| Qualitative | Semi-structured interview design, coding, and thematic analysis |
+| Evidence synthesis | PRISMA 2020 systematic reviews and bibliometric mapping · VOSviewer |
+
+## Academic service & recognition
+
+- **Research leadership:** Director of Research and Professional Development, International Students Association at Universitas Muhammadiyah Yogyakarta. Coordinated the 2026 ISA International Research Bootcamp.
+- **Peer review:** Reviewer for the *International Journal of Education and Practice* and the *Asian Journal of Interdisciplinary Research* (2026).
+- **Best Paper Award, Human Resource Track:** International Student Colloquium Collaboration (2025), for co-authored work on transformational leadership, innovation, and employee creativity in Jakarta retail-export SMEs.
 
 ## Academic background & collaboration
 
-**Master of Management (Human Resource Management)** · Universitas Muhammadiyah Yogyakarta, Indonesia  
+**Master of Management (Human Resource Management)** · Universitas Muhammadiyah Yogyakarta, Indonesia. Academic requirements completed with a full scholarship.  
 **BA (Hons), English Language and Literature** · Asian University of Bangladesh, Bangladesh
 
 I welcome conversations about doctoral research and collaboration on leadership, employee AI readiness, and responsible AI in organizations. [Connect on LinkedIn](https://www.linkedin.com/in/israfilmunna/).
