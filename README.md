@@ -41,8 +41,6 @@ This study examines whether perceived organizational support helps explain the l
 
 ## Research agenda
 
-<img src="assets/research-themes.svg" width="840" alt="Three research themes: digital leadership and AI readiness; responsible AI in HRM; human–AI collaboration">
-
 1. **Digital leadership and AI readiness.** How do managers help employees develop the skills and confidence to use AI at work?
 2. **Responsible AI in HRM.** When do transparency and perceived fairness build trust in AI-supported HR decisions?
 3. **Human–AI collaboration.** How can employees use AI effectively while retaining autonomy and judgment?
