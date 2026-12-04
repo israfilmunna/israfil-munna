@@ -9,6 +9,8 @@
   <a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="100" height="33"></a>
 </p>
 
+[Israfil Munna on Instagram (@israfil_munna2026)](https://www.instagram.com/israfil_munna2026/)
+
 I’m Israfil Munna, a management and digital leadership researcher. I study AI adoption at work, employee trust in AI-supported decisions, and how electronic human resource management (E-HRM) relates to employee engagement. My research focuses on small and medium-sized enterprises and higher education in Bangladesh and Indonesia.
 
 [Featured work](#featured-work) · [Research agenda](#research-agenda) · [Methods](#methods) · [Academic service](#academic-service--recognition) · [Publication list](https://github.com/israfilmunna/israfilmunna/blob/main/PUBLICATIONS.md)
