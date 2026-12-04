@@ -1,16 +1,34 @@
+<p align="center"><img src="assets/research-portfolio.svg" width="960" alt="Israfil Munna | Research portfolio in management, digital leadership, responsible AI, and HRM"></p>
+
+<p align="center">
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=60781126500"><img src="assets/link-scopus.svg" alt="Scopus" width="94" height="33"></a>
+  <a href="https://scholar.google.com/citations?user=hfNSEOEAAAAJ&amp;hl=en"><img src="assets/link-scholar.svg" alt="Google Scholar" width="144" height="33"></a>
+  <a href="https://orcid.org/0009-0007-4544-6769"><img src="assets/link-orcid.svg" alt="ORCID" width="94" height="33"></a>
+  <a href="https://www.linkedin.com/in/israfilmunna/"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="100" height="33"></a>
+</p>
+
+<p align="center"><a href="#research-agenda">Research agenda</a> &nbsp;·&nbsp; <a href="#selected-publications">Publications</a> &nbsp;·&nbsp; <a href="#research-methods">Methods</a> &nbsp;·&nbsp; <a href="#collaboration">Collaboration</a></p>
+
 # Israfil Munna
 
-**Management researcher | Digital leadership, organizational behavior, and responsible AI in HRM**
-
-I study how leaders and HR practices shape employees’ readiness to adopt AI and work alongside it. My research focuses on organizations in South and Southeast Asia, including SMEs and higher education institutions.
-
-[Google Scholar](https://scholar.google.com/citations?user=hfNSEOEAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0007-4544-6769) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60781126500) · [LinkedIn](https://www.linkedin.com/in/israfilmunna/)
+> **How can organizations adopt AI in ways that earn employees’ trust and support their judgment?**
+>
+> I study how leaders and HR practices shape employees’ readiness to adopt AI and work alongside it, with a focus on SMEs and higher education in South and Southeast Asia.
 
 ## Research agenda
 
-- **Digital leadership and AI readiness:** How do leaders help employees develop the skills and confidence to use AI at work?
-- **Trust and responsible AI in HRM:** How do transparency and perceived fairness affect whether employees trust AI-supported HR decisions?
-- **Human–AI collaboration:** What helps employees use AI in ways that improve their work while preserving their judgment and autonomy?
+### Digital leadership and AI readiness
+
+How do leaders help employees develop the skills and confidence to use AI at work?
+
+### Trust and responsible AI in HRM
+
+How do transparency and perceived fairness affect whether employees trust AI-supported HR decisions?
+
+### Human–AI collaboration
+
+What helps employees use AI in ways that improve their work while preserving their judgment and autonomy?
+
 
 ## Selected publications
 
